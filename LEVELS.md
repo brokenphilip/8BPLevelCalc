@@ -1,4 +1,4 @@
-| From | -> | To | XP | Rank | Old League | Total XP | To LVL 999
+| From | -> | To | XP | Rank | Old League | Total XP | To LVL 999 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | -> | 2 | 14 | Trainee | Brass | 14 | 0.00% |
 | 2 | -> | 3 | 127 | Trainee | Brass | 141 | 0.00% |
